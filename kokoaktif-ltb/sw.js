@@ -2,7 +2,7 @@
 
 const ROOT = new URL(self.registration.scope);
 const CACHE_PREFIX = 'kokoaktif-ltb:' + ROOT.pathname + ':';
-const CACHE = CACHE_PREFIX + 'v1';
+const CACHE = CACHE_PREFIX + 'v2';
 const FILES = ['./', './style.css', './install.js', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
