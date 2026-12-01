@@ -33,7 +33,7 @@ window.addEventListener('beforeinstallprompt', event => {
 window.addEventListener('appinstalled', () => {
   installPrompt = null;
   install.hidden = true;
-  announce('KokoAktif LTB telah dipasang. Buka melalui ikon aplikasi.');
+  announce('e-PAJSKLTB telah dipasang. Buka melalui ikon aplikasi.');
 });
 
 install.addEventListener('click', async () => {
@@ -52,11 +52,11 @@ install.addEventListener('click', async () => {
       install.hidden = true;
       announce('Pemasangan dipilih dalam pelayar. Ikon tersedia apabila pemasangan selesai.');
     } else {
-      announce('Pemasangan dibatalkan. Cikgu masih boleh buka KokoAktif LTB di sini.');
+      announce('Pemasangan dibatalkan. Cikgu masih boleh buka e-PAJSKLTB di sini.');
     }
   } catch (error) {
     announce(error.name === 'AbortError'
-      ? 'Pemasangan dibatalkan. Cikgu masih boleh buka KokoAktif LTB di sini.'
+      ? 'Pemasangan dibatalkan. Cikgu masih boleh buka e-PAJSKLTB di sini.'
       : 'Dialog pemasangan tidak dapat dibuka. Muat semula halaman ini dan cuba lagi.');
   } finally {
     install.disabled = false;
