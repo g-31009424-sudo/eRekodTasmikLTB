@@ -42,9 +42,12 @@ button, a {
   text-decoration: none;
   cursor: pointer;
 }
-button { background: #1d61cf; border-color: #1d61cf; color: white; }
+button, a.primary { background: #1d61cf; border-color: #1d61cf; color: white; }
 button:disabled { opacity: .74; cursor: wait; }
 a:hover { border-color: #276dec; background: #f2f7ff; }
-button:hover:not(:disabled) { background: #174da7; }
+button:hover:not(:disabled), a.primary:hover { background: #174da7; }
 button:focus-visible, a:focus-visible { outline: 3px solid #81aef0; outline-offset: 3px; }
-#status, #apple-help { margin-top: 14px; font-size: 14px; }
+#status, #apple-help, .account-note { margin-top: 14px; font-size: 14px; }
+details { margin-top: 17px; padding-top: 12px; border-top: 1px solid #d8e5f4; font-size: 14px; }
+summary { color: #204f8f; cursor: pointer; font-weight: 650; }
+details p { margin-top: 9px; }

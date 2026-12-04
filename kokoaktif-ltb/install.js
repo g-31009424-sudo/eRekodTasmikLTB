@@ -14,9 +14,7 @@ function announce(message) {
   status.hidden = false;
 }
 
-if (standalone && navigator.onLine) {
-  window.location.replace(document.getElementById('open-app').href);
-} else if (!standalone) {
+if (!standalone) {
   appleHelp.hidden = !appleMobile;
   install.hidden = appleMobile || (!nativeInstallAvailable && !('onbeforeinstallprompt' in window));
 }
